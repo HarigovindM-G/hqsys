@@ -1,0 +1,28 @@
+# Portfolio Backtest Configuration
+# Use this to test different strategy combinations
+
+portfolio:
+  name: "Test_Portfolio"
+  
+strategies:
+  - name: "momentum_20d"
+    type: "momentum"
+    enabled: true
+    weight: 0.7
+    params:
+      lookback_period: 20
+      top_n: 10
+  
+  - name: "mean_reversion_20d"
+    type: "mean_reversion"
+    enabled: false  # Disabled for now
+    weight: 0.3
+    params:
+      lookback_period: 20
+      top_n: 10
+      z_score_threshold: -0.5
+
+# You can create multiple config files:
+# portfolio_config_momentum_only.yaml
+# portfolio_config_60_40.yaml
+# portfolio_config_all_strategies.yaml

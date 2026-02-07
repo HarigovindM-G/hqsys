@@ -1,0 +1,11 @@
+portfolio:
+  name: "Momentum_Only"
+  
+strategies:
+  - name: "momentum_20d"
+    type: "momentum"
+    enabled: true
+    weight: 1.0
+    params:
+      lookback_period: 20
+      top_n: 10

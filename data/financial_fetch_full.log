@@ -1,0 +1,652 @@
+Initialized financial data fetcher for NIFTY Midcap 150
+  Total symbols: 150
+
+============================================================
+FINANCIAL DATA UPDATE
+============================================================
+
+Step 1: Fetching data...
+
+============================================================
+Fetching financial data for 150 stocks
+============================================================
+
+
+[1/150] Processing MOTILALOFS...
+Fetching MOTILALOFS from https://www.screener.in/company/MOTILALOFS/consolidated/
+  ✓ Successfully fetched MOTILALOFS
+
+[2/150] Processing OIL...
+Fetching OIL from https://www.screener.in/company/OIL/consolidated/
+  ✓ Successfully fetched OIL
+
+[3/150] Processing NATIONALUM...
+Fetching NATIONALUM from https://www.screener.in/company/NATIONALUM/consolidated/
+  ✓ Successfully fetched NATIONALUM
+
+[4/150] Processing PETRONET...
+Fetching PETRONET from https://www.screener.in/company/PETRONET/consolidated/
+  ✓ Successfully fetched PETRONET
+
+[5/150] Processing GVT&D...
+Fetching GVT&D from https://www.screener.in/company/GVT&D/consolidated/
+  ✓ Successfully fetched GVT&D
+
+[6/150] Processing BDL...
+Fetching BDL from https://www.screener.in/company/BDL/consolidated/
+  ✓ Successfully fetched BDL
+
+[7/150] Processing HINDPETRO...
+Fetching HINDPETRO from https://www.screener.in/company/HINDPETRO/consolidated/
+  ✓ Successfully fetched HINDPETRO
+
+[8/150] Processing NLCINDIA...
+Fetching NLCINDIA from https://www.screener.in/company/NLCINDIA/consolidated/
+  ✓ Successfully fetched NLCINDIA
+
+[9/150] Processing CRISIL...
+Fetching CRISIL from https://www.screener.in/company/CRISIL/consolidated/
+  ✓ Successfully fetched CRISIL
+
+[10/150] Processing FACT...
+Fetching FACT from https://www.screener.in/company/FACT/consolidated/
+  ✓ Successfully fetched FACT
+
+[11/150] Processing JKCEMENT...
+Fetching JKCEMENT from https://www.screener.in/company/JKCEMENT/consolidated/
+  ✓ Successfully fetched JKCEMENT
+
+[12/150] Processing NHPC...
+Fetching NHPC from https://www.screener.in/company/NHPC/consolidated/
+  ✓ Successfully fetched NHPC
+
+[13/150] Processing SRF...
+Fetching SRF from https://www.screener.in/company/SRF/consolidated/
+  ✓ Successfully fetched SRF
+
+[14/150] Processing ASTRAL...
+Fetching ASTRAL from https://www.screener.in/company/ASTRAL/consolidated/
+  ✓ Successfully fetched ASTRAL
+
+[15/150] Processing POWERINDIA...
+Fetching POWERINDIA from https://www.screener.in/company/POWERINDIA/consolidated/
+  ✓ Successfully fetched POWERINDIA
+
+[16/150] Processing NMDC...
+Fetching NMDC from https://www.screener.in/company/NMDC/consolidated/
+  ✓ Successfully fetched NMDC
+
+[17/150] Processing 360ONE...
+Fetching 360ONE from https://www.screener.in/company/360ONE/consolidated/
+  ✓ Successfully fetched 360ONE
+
+[18/150] Processing COCHINSHIP...
+Fetching COCHINSHIP from https://www.screener.in/company/COCHINSHIP/consolidated/
+  ✓ Successfully fetched COCHINSHIP
+
+[19/150] Processing MFSL...
+Fetching MFSL from https://www.screener.in/company/MFSL/consolidated/
+  ✓ Successfully fetched MFSL
+
+[20/150] Processing LLOYDSME...
+Fetching LLOYDSME from https://www.screener.in/company/LLOYDSME/consolidated/
+  ✓ Successfully fetched LLOYDSME
+
+[21/150] Processing SUZLON...
+Fetching SUZLON from https://www.screener.in/company/SUZLON/consolidated/
+  ✓ Successfully fetched SUZLON
+
+[22/150] Processing CUMMINSIND...
+Fetching CUMMINSIND from https://www.screener.in/company/CUMMINSIND/consolidated/
+  ✓ Successfully fetched CUMMINSIND
+
+[23/150] Processing IDBI...
+Fetching IDBI from https://www.screener.in/company/IDBI/consolidated/
+  ✓ Successfully fetched IDBI
+
+[24/150] Processing KPRMILL...
+Fetching KPRMILL from https://www.screener.in/company/KPRMILL/consolidated/
+  ✓ Successfully fetched KPRMILL
+
+[25/150] Processing SUPREMEIND...
+Fetching SUPREMEIND from https://www.screener.in/company/SUPREMEIND/consolidated/
+  ✓ Successfully fetched SUPREMEIND
+
+[26/150] Processing SBICARD...
+Fetching SBICARD from https://www.screener.in/company/SBICARD/consolidated/
+  ✓ Successfully fetched SBICARD
+
+[27/150] Processing NAM-INDIA...
+Fetching NAM-INDIA from https://www.screener.in/company/NAM-INDIA/consolidated/
+  ✓ Successfully fetched NAM-INDIA
+
+[28/150] Processing HONAUT...
+Fetching HONAUT from https://www.screener.in/company/HONAUT/consolidated/
+  ✓ Successfully fetched HONAUT
+
+[29/150] Processing RVNL...
+Fetching RVNL from https://www.screener.in/company/RVNL/consolidated/
+  ✓ Successfully fetched RVNL
+
+[30/150] Processing MUTHOOTFIN...
+Fetching MUTHOOTFIN from https://www.screener.in/company/MUTHOOTFIN/consolidated/
+  ✓ Successfully fetched MUTHOOTFIN
+
+[31/150] Processing IDEA...
+Fetching IDEA from https://www.screener.in/company/IDEA/consolidated/
+  ✓ Successfully fetched IDEA
+
+[32/150] Processing PAYTM...
+Fetching PAYTM from https://www.screener.in/company/PAYTM/consolidated/
+  ✓ Successfully fetched PAYTM
+
+[33/150] Processing YESBANK...
+Fetching YESBANK from https://www.screener.in/company/YESBANK/consolidated/
+  ✓ Successfully fetched YESBANK
+
+[34/150] Processing GLAXO...
+Fetching GLAXO from https://www.screener.in/company/GLAXO/consolidated/
+  ✓ Successfully fetched GLAXO
+
+[35/150] Processing TORNTPOWER...
+Fetching TORNTPOWER from https://www.screener.in/company/TORNTPOWER/consolidated/
+  ✓ Successfully fetched TORNTPOWER
+
+[36/150] Processing KEI...
+Fetching KEI from https://www.screener.in/company/KEI/consolidated/
+  ✓ Successfully fetched KEI
+
+[37/150] Processing SJVN...
+Fetching SJVN from https://www.screener.in/company/SJVN/consolidated/
+  ✓ Successfully fetched SJVN
+
+[38/150] Processing M&MFIN...
+Fetching M&MFIN from https://www.screener.in/company/M&MFIN/consolidated/
+  ✓ Successfully fetched M&MFIN
+
+[39/150] Processing IRB...
+Fetching IRB from https://www.screener.in/company/IRB/consolidated/
+  ✓ Successfully fetched IRB
+
+[40/150] Processing MPHASIS...
+Fetching MPHASIS from https://www.screener.in/company/MPHASIS/consolidated/
+  ✓ Successfully fetched MPHASIS
+
+[41/150] Processing BSE...
+Fetching BSE from https://www.screener.in/company/BSE/consolidated/
+  ✓ Successfully fetched BSE
+
+[42/150] Processing PRESTIGE...
+Fetching PRESTIGE from https://www.screener.in/company/PRESTIGE/consolidated/
+  ✓ Successfully fetched PRESTIGE
+
+[43/150] Processing NIACL...
+Fetching NIACL from https://www.screener.in/company/NIACL/consolidated/
+  ✓ Successfully fetched NIACL
+
+[44/150] Processing POLYCAB...
+Fetching POLYCAB from https://www.screener.in/company/POLYCAB/consolidated/
+  ✓ Successfully fetched POLYCAB
+
+[45/150] Processing BHEL...
+Fetching BHEL from https://www.screener.in/company/BHEL/consolidated/
+  ✓ Successfully fetched BHEL
+
+[46/150] Processing WAAREEENER...
+Fetching WAAREEENER from https://www.screener.in/company/WAAREEENER/consolidated/
+  ✓ Successfully fetched WAAREEENER
+
+[47/150] Processing CONCOR...
+Fetching CONCOR from https://www.screener.in/company/CONCOR/consolidated/
+  ✓ Successfully fetched CONCOR
+
+[48/150] Processing APLAPOLLO...
+Fetching APLAPOLLO from https://www.screener.in/company/APLAPOLLO/consolidated/
+  ✓ Successfully fetched APLAPOLLO
+
+[49/150] Processing TATAINVEST...
+Fetching TATAINVEST from https://www.screener.in/company/TATAINVEST/consolidated/
+  ✓ Successfully fetched TATAINVEST
+
+[50/150] Processing GUJGASLTD...
+Fetching GUJGASLTD from https://www.screener.in/company/GUJGASLTD/consolidated/
+  ✓ Successfully fetched GUJGASLTD
+
+[51/150] Processing NTPCGREEN...
+Fetching NTPCGREEN from https://www.screener.in/company/NTPCGREEN/consolidated/
+  ✓ Successfully fetched NTPCGREEN
+
+[52/150] Processing FORTIS...
+Fetching FORTIS from https://www.screener.in/company/FORTIS/consolidated/
+  ✓ Successfully fetched FORTIS
+
+[53/150] Processing IRCTC...
+Fetching IRCTC from https://www.screener.in/company/IRCTC/consolidated/
+  ✓ Successfully fetched IRCTC
+
+[54/150] Processing PIIND...
+Fetching PIIND from https://www.screener.in/company/PIIND/consolidated/
+  ✓ Successfully fetched PIIND
+
+[55/150] Processing UNIONBANK...
+Fetching UNIONBANK from https://www.screener.in/company/UNIONBANK/consolidated/
+  ✓ Successfully fetched UNIONBANK
+
+[56/150] Processing LTF...
+Fetching LTF from https://www.screener.in/company/LTF/consolidated/
+  ✓ Successfully fetched LTF
+
+[57/150] Processing 3MINDIA...
+Fetching 3MINDIA from https://www.screener.in/company/3MINDIA/consolidated/
+  ✓ Successfully fetched 3MINDIA
+
+[58/150] Processing LICHSGFIN...
+Fetching LICHSGFIN from https://www.screener.in/company/LICHSGFIN/consolidated/
+  ✓ Successfully fetched LICHSGFIN
+
+[59/150] Processing IPCALAB...
+Fetching IPCALAB from https://www.screener.in/company/IPCALAB/consolidated/
+  ✓ Successfully fetched IPCALAB
+
+[60/150] Processing UCOBANK...
+Fetching UCOBANK from https://www.screener.in/company/UCOBANK/consolidated/
+  ✓ Successfully fetched UCOBANK
+
+[61/150] Processing PHOENIXLTD...
+Fetching PHOENIXLTD from https://www.screener.in/company/PHOENIXLTD/consolidated/
+  ✓ Successfully fetched PHOENIXLTD
+
+[62/150] Processing THERMAX...
+Fetching THERMAX from https://www.screener.in/company/THERMAX/consolidated/
+  ✓ Successfully fetched THERMAX
+
+[63/150] Processing SAIL...
+Fetching SAIL from https://www.screener.in/company/SAIL/consolidated/
+  ✓ Successfully fetched SAIL
+
+[64/150] Processing INDUSTOWER...
+Fetching INDUSTOWER from https://www.screener.in/company/INDUSTOWER/consolidated/
+  ✓ Successfully fetched INDUSTOWER
+
+[65/150] Processing IREDA...
+Fetching IREDA from https://www.screener.in/company/IREDA/consolidated/
+  ✓ Successfully fetched IREDA
+
+[66/150] Processing IGL...
+Fetching IGL from https://www.screener.in/company/IGL/consolidated/
+  ✓ Successfully fetched IGL
+
+[67/150] Processing IOB...
+Fetching IOB from https://www.screener.in/company/IOB/consolidated/
+  ✓ Successfully fetched IOB
+
+[68/150] Processing VOLTAS...
+Fetching VOLTAS from https://www.screener.in/company/VOLTAS/consolidated/
+  ✓ Successfully fetched VOLTAS
+
+[69/150] Processing PERSISTENT...
+Fetching PERSISTENT from https://www.screener.in/company/PERSISTENT/consolidated/
+  ✓ Successfully fetched PERSISTENT
+
+[70/150] Processing BANKINDIA...
+Fetching BANKINDIA from https://www.screener.in/company/BANKINDIA/consolidated/
+  ✓ Successfully fetched BANKINDIA
+
+[71/150] Processing BIOCON...
+Fetching BIOCON from https://www.screener.in/company/BIOCON/consolidated/
+  ✓ Successfully fetched BIOCON
+
+[72/150] Processing COFORGE...
+Fetching COFORGE from https://www.screener.in/company/COFORGE/consolidated/
+  ✓ Successfully fetched COFORGE
+
+[73/150] Processing UBL...
+Fetching UBL from https://www.screener.in/company/UBL/consolidated/
+  ✓ Successfully fetched UBL
+
+[74/150] Processing INDIANB...
+Fetching INDIANB from https://www.screener.in/company/INDIANB/consolidated/
+  ✓ Successfully fetched INDIANB
+
+[75/150] Processing LINDEINDIA...
+Fetching LINDEINDIA from https://www.screener.in/company/LINDEINDIA/consolidated/
+  ✓ Successfully fetched LINDEINDIA
+
+[76/150] Processing HDFCAMC...
+Fetching HDFCAMC from https://www.screener.in/company/HDFCAMC/consolidated/
+  ✓ Successfully fetched HDFCAMC
+
+[77/150] Processing HUDCO...
+Fetching HUDCO from https://www.screener.in/company/HUDCO/consolidated/
+  ✓ Successfully fetched HUDCO
+
+[78/150] Processing ICICIPRULI...
+Fetching ICICIPRULI from https://www.screener.in/company/ICICIPRULI/consolidated/
+  ✓ Successfully fetched ICICIPRULI
+
+[79/150] Processing MEDANTA...
+Fetching MEDANTA from https://www.screener.in/company/MEDANTA/consolidated/
+  ✓ Successfully fetched MEDANTA
+
+[80/150] Processing JSL...
+Fetching JSL from https://www.screener.in/company/JSL/consolidated/
+  ✓ Successfully fetched JSL
+
+[81/150] Processing ITCHOTELS...
+Fetching ITCHOTELS from https://www.screener.in/company/ITCHOTELS/consolidated/
+  ✓ Successfully fetched ITCHOTELS
+
+[82/150] Processing BHARATFORG...
+Fetching BHARATFORG from https://www.screener.in/company/BHARATFORG/consolidated/
+  ✓ Successfully fetched BHARATFORG
+
+[83/150] Processing DEEPAKNTR...
+Fetching DEEPAKNTR from https://www.screener.in/company/DEEPAKNTR/consolidated/
+  ✓ Successfully fetched DEEPAKNTR
+
+[84/150] Processing AUROPHARMA...
+Fetching AUROPHARMA from https://www.screener.in/company/AUROPHARMA/consolidated/
+  ✓ Successfully fetched AUROPHARMA
+
+[85/150] Processing TIINDIA...
+Fetching TIINDIA from https://www.screener.in/company/TIINDIA/consolidated/
+  ✓ Successfully fetched TIINDIA
+
+[86/150] Processing AJANTPHARM...
+Fetching AJANTPHARM from https://www.screener.in/company/AJANTPHARM/consolidated/
+  ✓ Successfully fetched AJANTPHARM
+
+[87/150] Processing GODREJPROP...
+Fetching GODREJPROP from https://www.screener.in/company/GODREJPROP/consolidated/
+  ✓ Successfully fetched GODREJPROP
+
+[88/150] Processing TATATECH...
+Fetching TATATECH from https://www.screener.in/company/TATATECH/consolidated/
+  ✓ Successfully fetched TATATECH
+
+[89/150] Processing JSWINFRA...
+Fetching JSWINFRA from https://www.screener.in/company/JSWINFRA/consolidated/
+  ✓ Successfully fetched JSWINFRA
+
+[90/150] Processing MAHABANK...
+Fetching MAHABANK from https://www.screener.in/company/MAHABANK/consolidated/
+  ✓ Successfully fetched MAHABANK
+
+[91/150] Processing OBEROIRLTY...
+Fetching OBEROIRLTY from https://www.screener.in/company/OBEROIRLTY/consolidated/
+  ✓ Successfully fetched OBEROIRLTY
+
+[92/150] Processing ACC...
+Fetching ACC from https://www.screener.in/company/ACC/consolidated/
+  ✓ Successfully fetched ACC
+
+[93/150] Processing ENDURANCE...
+Fetching ENDURANCE from https://www.screener.in/company/ENDURANCE/consolidated/
+  ✓ Successfully fetched ENDURANCE
+
+[94/150] Processing GMRAIRPORT...
+Fetching GMRAIRPORT from https://www.screener.in/company/GMRAIRPORT/consolidated/
+  ✓ Successfully fetched GMRAIRPORT
+
+[95/150] Processing KALYANKJIL...
+Fetching KALYANKJIL from https://www.screener.in/company/KALYANKJIL/consolidated/
+  ✓ Successfully fetched KALYANKJIL
+
+[96/150] Processing BALKRISIND...
+Fetching BALKRISIND from https://www.screener.in/company/BALKRISIND/consolidated/
+  ✓ Successfully fetched BALKRISIND
+
+[97/150] Processing BLUESTARCO...
+Fetching BLUESTARCO from https://www.screener.in/company/BLUESTARCO/consolidated/
+  ✓ Successfully fetched BLUESTARCO
+
+[98/150] Processing GODFRYPHLP...
+Fetching GODFRYPHLP from https://www.screener.in/company/GODFRYPHLP/consolidated/
+  ✓ Successfully fetched GODFRYPHLP
+
+[99/150] Processing ABBOTINDIA...
+Fetching ABBOTINDIA from https://www.screener.in/company/ABBOTINDIA/consolidated/
+  ✓ Successfully fetched ABBOTINDIA
+
+[100/150] Processing SCHAEFFLER...
+Fetching SCHAEFFLER from https://www.screener.in/company/SCHAEFFLER/consolidated/
+  ✓ Successfully fetched SCHAEFFLER
+
+[101/150] Processing MANKIND...
+Fetching MANKIND from https://www.screener.in/company/MANKIND/consolidated/
+  ✓ Successfully fetched MANKIND
+
+[102/150] Processing DALBHARAT...
+Fetching DALBHARAT from https://www.screener.in/company/DALBHARAT/consolidated/
+  ✓ Successfully fetched DALBHARAT
+
+[103/150] Processing AUBANK...
+Fetching AUBANK from https://www.screener.in/company/AUBANK/consolidated/
+  ✓ Successfully fetched AUBANK
+
+[104/150] Processing MRF...
+Fetching MRF from https://www.screener.in/company/MRF/consolidated/
+  ✓ Successfully fetched MRF
+
+[105/150] Processing DIXON...
+Fetching DIXON from https://www.screener.in/company/DIXON/consolidated/
+  ✓ Successfully fetched DIXON
+
+[106/150] Processing SWIGGY...
+Fetching SWIGGY from https://www.screener.in/company/SWIGGY/consolidated/
+  ✓ Successfully fetched SWIGGY
+
+[107/150] Processing HEROMOTOCO...
+Fetching HEROMOTOCO from https://www.screener.in/company/HEROMOTOCO/consolidated/
+  ✓ Successfully fetched HEROMOTOCO
+
+[108/150] Processing AWL...
+Fetching AWL from https://www.screener.in/company/AWL/consolidated/
+  ✓ Successfully fetched AWL
+
+[109/150] Processing SUNDARMFIN...
+Fetching SUNDARMFIN from https://www.screener.in/company/SUNDARMFIN/consolidated/
+  ✓ Successfully fetched SUNDARMFIN
+
+[110/150] Processing GLENMARK...
+Fetching GLENMARK from https://www.screener.in/company/GLENMARK/consolidated/
+  ✓ Successfully fetched GLENMARK
+
+[111/150] Processing PATANJALI...
+Fetching PATANJALI from https://www.screener.in/company/PATANJALI/consolidated/
+  ✓ Successfully fetched PATANJALI
+
+[112/150] Processing JUBLFOOD...
+Fetching JUBLFOOD from https://www.screener.in/company/JUBLFOOD/consolidated/
+  ✓ Successfully fetched JUBLFOOD
+
+[113/150] Processing POLICYBZR...
+Fetching POLICYBZR from https://www.screener.in/company/POLICYBZR/consolidated/
+  ✓ Successfully fetched POLICYBZR
+
+[114/150] Processing ABCAPITAL...
+Fetching ABCAPITAL from https://www.screener.in/company/ABCAPITAL/consolidated/
+  ✓ Successfully fetched ABCAPITAL
+
+[115/150] Processing OFSS...
+Fetching OFSS from https://www.screener.in/company/OFSS/consolidated/
+  ✓ Successfully fetched OFSS
+
+[116/150] Processing LTTS...
+Fetching LTTS from https://www.screener.in/company/LTTS/consolidated/
+  ✓ Successfully fetched LTTS
+
+[117/150] Processing UPL...
+Fetching UPL from https://www.screener.in/company/UPL/consolidated/
+  ✓ Successfully fetched UPL
+
+[118/150] Processing ATGL...
+Fetching ATGL from https://www.screener.in/company/ATGL/consolidated/
+  ✓ Successfully fetched ATGL
+
+[119/150] Processing PREMIERENE...
+Fetching PREMIERENE from https://www.screener.in/company/PREMIERENE/consolidated/
+  ✓ Successfully fetched PREMIERENE
+
+[120/150] Processing GICRE...
+Fetching GICRE from https://www.screener.in/company/GICRE/consolidated/
+  ✓ Successfully fetched GICRE
+
+[121/150] Processing TATACOMM...
+Fetching TATACOMM from https://www.screener.in/company/TATACOMM/consolidated/
+  ✓ Successfully fetched TATACOMM
+
+[122/150] Processing EXIDEIND...
+Fetching EXIDEIND from https://www.screener.in/company/EXIDEIND/consolidated/
+  ✓ Successfully fetched EXIDEIND
+
+[123/150] Processing FEDERALBNK...
+Fetching FEDERALBNK from https://www.screener.in/company/FEDERALBNK/consolidated/
+  ✓ Successfully fetched FEDERALBNK
+
+[124/150] Processing TATAELXSI...
+Fetching TATAELXSI from https://www.screener.in/company/TATAELXSI/consolidated/
+  ✓ Successfully fetched TATAELXSI
+
+[125/150] Processing PGHH...
+Fetching PGHH from https://www.screener.in/company/PGHH/consolidated/
+  ✓ Successfully fetched PGHH
+
+[126/150] Processing AIAENG...
+Fetching AIAENG from https://www.screener.in/company/AIAENG/consolidated/
+  ✓ Successfully fetched AIAENG
+
+[127/150] Processing ALKEM...
+Fetching ALKEM from https://www.screener.in/company/ALKEM/consolidated/
+  ✓ Successfully fetched ALKEM
+
+[128/150] Processing SONACOMS...
+Fetching SONACOMS from https://www.screener.in/company/SONACOMS/consolidated/
+  ✓ Successfully fetched SONACOMS
+
+[129/150] Processing UNOMINDA...
+Fetching UNOMINDA from https://www.screener.in/company/UNOMINDA/consolidated/
+  ✓ Successfully fetched UNOMINDA
+
+[130/150] Processing NYKAA...
+Fetching NYKAA from https://www.screener.in/company/NYKAA/consolidated/
+  ✓ Successfully fetched NYKAA
+
+[131/150] Processing COROMANDEL...
+Fetching COROMANDEL from https://www.screener.in/company/COROMANDEL/consolidated/
+  ✓ Successfully fetched COROMANDEL
+
+[132/150] Processing INDUSINDBK...
+Fetching INDUSINDBK from https://www.screener.in/company/INDUSINDBK/consolidated/
+  ✓ Successfully fetched INDUSINDBK
+
+[133/150] Processing GODREJIND...
+Fetching GODREJIND from https://www.screener.in/company/GODREJIND/consolidated/
+  ✓ Successfully fetched GODREJIND
+
+[134/150] Processing HEXT...
+Fetching HEXT from https://www.screener.in/company/HEXT/consolidated/
+  ✓ Successfully fetched HEXT
+
+[135/150] Processing KPITTECH...
+Fetching KPITTECH from https://www.screener.in/company/KPITTECH/consolidated/
+  ✓ Successfully fetched KPITTECH
+
+[136/150] Processing PAGEIND...
+Fetching PAGEIND from https://www.screener.in/company/PAGEIND/consolidated/
+  ✓ Successfully fetched PAGEIND
+
+[137/150] Processing COLPAL...
+Fetching COLPAL from https://www.screener.in/company/COLPAL/consolidated/
+  ✓ Successfully fetched COLPAL
+
+[138/150] Processing APOLLOTYRE...
+Fetching APOLLOTYRE from https://www.screener.in/company/APOLLOTYRE/consolidated/
+  ✓ Successfully fetched APOLLOTYRE
+
+[139/150] Processing LUPIN...
+Fetching LUPIN from https://www.screener.in/company/LUPIN/consolidated/
+  ✓ Successfully fetched LUPIN
+
+[140/150] Processing ESCORTS...
+Fetching ESCORTS from https://www.screener.in/company/ESCORTS/consolidated/
+  ✓ Successfully fetched ESCORTS
+
+[141/150] Processing ASHOKLEY...
+Fetching ASHOKLEY from https://www.screener.in/company/ASHOKLEY/consolidated/
+  ✓ Successfully fetched ASHOKLEY
+
+[142/150] Processing APARINDS...
+Fetching APARINDS from https://www.screener.in/company/APARINDS/consolidated/
+  ✓ Successfully fetched APARINDS
+
+[143/150] Processing SYNGENE...
+Fetching SYNGENE from https://www.screener.in/company/SYNGENE/consolidated/
+  ✓ Successfully fetched SYNGENE
+
+[144/150] Processing DABUR...
+Fetching DABUR from https://www.screener.in/company/DABUR/consolidated/
+  ✓ Successfully fetched DABUR
+
+[145/150] Processing IDFCFIRSTB...
+Fetching IDFCFIRSTB from https://www.screener.in/company/IDFCFIRSTB/consolidated/
+  ✓ Successfully fetched IDFCFIRSTB
+
+[146/150] Processing MARICO...
+Fetching MARICO from https://www.screener.in/company/MARICO/consolidated/
+  ✓ Successfully fetched MARICO
+
+[147/150] Processing BERGEPAINT...
+Fetching BERGEPAINT from https://www.screener.in/company/BERGEPAINT/consolidated/
+  ✓ Successfully fetched BERGEPAINT
+
+[148/150] Processing FLUOROCHEM...
+Fetching FLUOROCHEM from https://www.screener.in/company/FLUOROCHEM/consolidated/
+  ✓ Successfully fetched FLUOROCHEM
+
+[149/150] Processing BHARTIHEXA...
+Fetching BHARTIHEXA from https://www.screener.in/company/BHARTIHEXA/consolidated/
+  ✓ Successfully fetched BHARTIHEXA
+
+[150/150] Processing VMM...
+Fetching VMM from https://www.screener.in/company/VMM/consolidated/
+  ✓ Successfully fetched VMM
+
+✓ Saved latest data to: data/financials/raw/nifty150midcap_latest_20260204_140746.csv
+✓ Saved quarterly data to: data/financials/raw/nifty150midcap_quarterly_20260204_140746.csv
+
+============================================================
+SUMMARY
+============================================================
+Successful: 150/150 stocks
+Failed: 0 stocks
+Quarterly records: 1779
+
+Step 2: Cleaning data...
+Cleaning quarterly financial data...
+✓ Cleaned quarterly data: 1779 records
+  Date range: 2012-03-01 00:00:00 to 2025-12-01 00:00:00
+  Stocks: 139
+Calculating TTM metrics...
+✓ Calculated TTM metrics
+Adding derived financial metrics...
+✓ Added derived metrics
+Preparing data for quality scoring...
+✓ Prepared 121 stocks for quality scoring
+  Latest quarter: 2025-12-01 00:00:00
+
+Step 3: Merging with existing data...
+  Loading existing data from: nifty150midcap_quarterly_clean_20260204.csv
+  Merged quarterly data: 1779 records
+
+Step 4: Saving updated data...
+
+✓ Saved quarterly data to: data/financials/clean/nifty150midcap_quarterly_clean_20260204.csv
+✓ Saved quality metrics to: data/financials/clean/nifty150midcap_quality_metrics_20260204.csv
+✓ Saved current quality metrics to: data/financials/clean/nifty150midcap_quality_metrics_current.csv
+
+============================================================
+UPDATE COMPLETE
+============================================================
+Total stocks: 121
+Latest quarter: 2025-12-01 00:00:00

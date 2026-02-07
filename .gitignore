@@ -1,0 +1,8 @@
+execution/zerodha_config.py
+venv
+docs/
+__pycache__/
+**/__pycache__/
+*.pyc
+logs/
+

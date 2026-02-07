@@ -1,0 +1,35 @@
+# Strategy Configuration
+# Define which strategies to run and how to combine them
+
+portfolio:
+  name: "Momentum_Portfolio"
+  rebalance_frequency: 20  # Days between rebalances
+  
+strategies:
+  - name: "momentum_20d"
+    type: "momentum"
+    enabled: true
+    weight: 1.0  # 100% allocation to this strategy
+    params:
+      lookback_period: 20
+      top_n: 10
+  
+  # Add more strategies here (currently disabled)
+  # - name: "mean_reversion_20d"
+  #   type: "mean_reversion"
+  #   enabled: false
+  #   weight: 0.5
+  #   params:
+  #     lookback_period: 20
+  #     top_n: 10
+  #     z_score_threshold: -1.0
+
+risk:
+  max_position_size: 0.15      # Max 15% per stock
+  max_total_exposure: 0.95     # Max 95% invested
+  max_positions: 10            # Max 10 stocks
+  max_drawdown_threshold: 0.15 # Halt if down 15%
+
+execution:
+  order_type: "MARKET"         # MARKET or LIMIT
+  product_type: "CNC"          # CNC (delivery) or MIS (intraday)

@@ -1,0 +1,131 @@
+================================================================================
+QUALITY-FILTERED MOMENTUM OPTIMIZATION SUMMARY
+================================================================================
+
+Generated: 2026-02-04 01:06:52
+Universe: nifty150midcap
+Combinations tested: 480
+
+Top 10 Parameter Combinations (by Sharpe Ratio):
+--------------------------------------------------------------------------------
+
+Rank 298:
+  Quality Threshold: 60.0
+  Momentum Lookback: 30.0 days
+  Rebalance Period: 20.0 days
+  Top N: 5.0 stocks
+  Total Return: 124.67%
+  Annual Return: 859.78%
+  Annual Volatility: 79.79%
+  Sharpe Ratio: 10.78
+  Max Drawdown: 9.49%
+  Rebalances: 25
+
+Rank 253:
+  Quality Threshold: 60.0
+  Momentum Lookback: 10.0 days
+  Rebalance Period: 30.0 days
+  Top N: 3.0 stocks
+  Total Return: 120.93%
+  Annual Return: 1192.00%
+  Annual Volatility: 112.50%
+  Sharpe Ratio: 10.60
+  Max Drawdown: 12.45%
+  Rebalances: 18
+
+Rank 377:
+  Quality Threshold: 70.0
+  Momentum Lookback: 30.0 days
+  Rebalance Period: 20.0 days
+  Top N: 3.0 stocks
+  Total Return: 166.46%
+  Annual Return: 1057.63%
+  Annual Volatility: 103.28%
+  Sharpe Ratio: 10.24
+  Max Drawdown: 13.41%
+  Rebalances: 25
+
+Rank 329:
+  Quality Threshold: 70.0
+  Momentum Lookback: 10.0 days
+  Rebalance Period: 20.0 days
+  Top N: 3.0 stocks
+  Total Return: 162.52%
+  Annual Return: 998.05%
+  Annual Volatility: 98.06%
+  Sharpe Ratio: 10.18
+  Max Drawdown: 12.94%
+  Rebalances: 26
+
+Rank 58:
+  Quality Threshold: 30.0
+  Momentum Lookback: 30.0 days
+  Rebalance Period: 20.0 days
+  Top N: 5.0 stocks
+  Total Return: 88.84%
+  Annual Return: 670.26%
+  Annual Volatility: 67.26%
+  Sharpe Ratio: 9.96
+  Max Drawdown: 9.31%
+  Rebalances: 25
+
+Rank 250:
+  Quality Threshold: 60.0
+  Momentum Lookback: 10.0 days
+  Rebalance Period: 20.0 days
+  Top N: 5.0 stocks
+  Total Return: 132.95%
+  Annual Return: 868.94%
+  Annual Volatility: 88.19%
+  Sharpe Ratio: 9.85
+  Max Drawdown: 11.20%
+  Rebalances: 26
+
+Rank 297:
+  Quality Threshold: 60.0
+  Momentum Lookback: 30.0 days
+  Rebalance Period: 20.0 days
+  Top N: 3.0 stocks
+  Total Return: 136.62%
+  Annual Return: 928.47%
+  Annual Volatility: 97.87%
+  Sharpe Ratio: 9.49
+  Max Drawdown: 9.94%
+  Rebalances: 25
+
+Rank 361:
+  Quality Threshold: 70.0
+  Momentum Lookback: 20.0 days
+  Rebalance Period: 20.0 days
+  Top N: 3.0 stocks
+  Total Return: 133.61%
+  Annual Return: 914.35%
+  Annual Volatility: 96.79%
+  Sharpe Ratio: 9.45
+  Max Drawdown: 13.44%
+  Rebalances: 25
+
+Rank 251:
+  Quality Threshold: 60.0
+  Momentum Lookback: 10.0 days
+  Rebalance Period: 20.0 days
+  Top N: 7.0 stocks
+  Total Return: 109.39%
+  Annual Return: 757.13%
+  Annual Volatility: 81.28%
+  Sharpe Ratio: 9.31
+  Max Drawdown: 10.59%
+  Rebalances: 26
+
+Rank 378:
+  Quality Threshold: 70.0
+  Momentum Lookback: 30.0 days
+  Rebalance Period: 20.0 days
+  Top N: 5.0 stocks
+  Total Return: 102.99%
+  Annual Return: 755.48%
+  Annual Volatility: 81.72%
+  Sharpe Ratio: 9.24
+  Max Drawdown: 11.02%
+  Rebalances: 25
+
